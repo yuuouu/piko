@@ -71,6 +71,10 @@
     <string name="piko_newx_group_verified_account_filtering_summary">Filter posts by timeline-reported account verification type</string>
     <string name="piko_newx_group_for_you_filtering_title">For You filtering</string>
     <string name="piko_newx_group_for_you_filtering_summary">Customize topic filtering and the For You tab selector</string>
+    <string name="piko_newx_hide_home_logo_title">Hide home X logo</string>
+    <string name="piko_newx_hide_home_logo_summary">Hide the center logo and its refresh animation. Tap the center to scroll to the top.</string>
+    <string name="piko_newx_hide_home_header_title">Hide entire home header</string>
+    <string name="piko_newx_hide_home_header_summary">Hide the avatar, logo and tabs. Swipe from the left edge to open the menu.</string>
     <string name="piko_newx_timeline_tabs_title">Timeline tabs to hide</string>
     <string name="piko_newx_timeline_tabs_summary">Choose which home timeline tab is hidden</string>
     <string name="piko_newx_timeline_tabs_show_both">Show both</string>
