@@ -76,6 +76,16 @@
     <string name="piko_newx_hide_home_logo_summary">Hide the center logo and its refresh animation. Tap the center to scroll to the top.</string>
     <string name="piko_newx_hide_home_header_title">Hide entire home header</string>
     <string name="piko_newx_hide_home_header_summary">Hide the avatar, logo and tabs. Swipe from the left edge to open the menu.</string>
+    <string name="piko_newx_video_speed_title">Default video speed</string>
+    <string name="piko_newx_video_speed_summary">Start videos at this speed even if X saved a different speed. You can still change it during playback.</string>
+    <string name="piko_newx_video_speed_system">Follow X</string>
+    <string name="piko_newx_video_speed_x_5">0.5×</string>
+    <string name="piko_newx_video_speed_x1">1×</string>
+    <string name="piko_newx_video_speed_x1_25">1.25×</string>
+    <string name="piko_newx_video_speed_x1_5">1.5×</string>
+    <string name="piko_newx_video_speed_x2">2×</string>
+    <string name="piko_newx_video_speed_x2_5">2.5×</string>
+    <string name="piko_newx_video_speed_x3">3×</string>
     <string name="piko_newx_hide_timeline_tabs_title">Hide timeline tabs bar</string>
     <string name="piko_newx_hide_timeline_tabs_summary">Removes the For You and Following tabs bar from NewX home timelines</string>
     <string name="piko_newx_hide_timeline_add_tab_title">Hide add tab button</string>
