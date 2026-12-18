@@ -68,6 +68,10 @@
     <string name="piko_newx_timeline_tabs_show_both">两项都显示</string>
     <string name="piko_newx_timeline_tabs_hide_for_you">隐藏“为你推荐”</string>
     <string name="piko_newx_timeline_tabs_hide_following">隐藏“正在关注”</string>
+    <string name="piko_newx_hide_home_logo_title">隐藏首页 X 标志</string>
+    <string name="piko_newx_hide_home_logo_summary">隐藏中间的标志和刷新动画，仍可点按中间区域回到顶部。</string>
+    <string name="piko_newx_hide_home_header_title">隐藏整个首页顶部栏</string>
+    <string name="piko_newx_hide_home_header_summary">隐藏头像、标志和时间线标签页。可从左边缘向右滑动打开菜单。</string>
     <string name="piko_newx_hide_timeline_tabs_title">隐藏时间线标签栏</string>
     <string name="piko_newx_hide_timeline_tabs_summary">隐藏 NewX 首页中“为你推荐”和“正在关注”所在的标签栏</string>
     <string name="piko_newx_hide_timeline_add_tab_title">隐藏添加标签页按钮</string>

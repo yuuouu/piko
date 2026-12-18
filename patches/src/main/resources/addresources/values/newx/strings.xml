@@ -72,6 +72,10 @@
     <string name="piko_newx_timeline_tabs_show_both">Show both</string>
     <string name="piko_newx_timeline_tabs_hide_for_you">Hide For You</string>
     <string name="piko_newx_timeline_tabs_hide_following">Hide Following</string>
+    <string name="piko_newx_hide_home_logo_title">Hide home X logo</string>
+    <string name="piko_newx_hide_home_logo_summary">Hide the center logo and its refresh animation. Tap the center to scroll to the top.</string>
+    <string name="piko_newx_hide_home_header_title">Hide entire home header</string>
+    <string name="piko_newx_hide_home_header_summary">Hide the avatar, logo and tabs. Swipe from the left edge to open the menu.</string>
     <string name="piko_newx_hide_timeline_tabs_title">Hide timeline tabs bar</string>
     <string name="piko_newx_hide_timeline_tabs_summary">Removes the For You and Following tabs bar from NewX home timelines</string>
     <string name="piko_newx_hide_timeline_add_tab_title">Hide add tab button</string>
